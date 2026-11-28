@@ -1,0 +1,354 @@
+[
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac25e"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20f"
+      },
+      "pseudo": "awa_gourmande"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1746230400000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac25f"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac210"
+      },
+      "pseudo": "fatou_veggie"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1750464000000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac260"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac211"
+      },
+      "pseudo": "jean_patissier"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1752278400000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac261"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac212"
+      },
+      "pseudo": "koffi_healthy"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1756944000000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac262"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac213"
+      },
+      "pseudo": "aminata_sg"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1763424000000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac263"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac214"
+      },
+      "pseudo": "claire_bio"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1768003200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac264"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac215"
+      },
+      "pseudo": "ibrahima_dev"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1772236800000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac265"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20f"
+      },
+      "pseudo": "awa_gourmande"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac210"
+      },
+      "pseudo": "fatou_veggie"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1750809600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac266"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac210"
+      },
+      "pseudo": "fatou_veggie"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20f"
+      },
+      "pseudo": "awa_gourmande"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1750809600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac267"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20f"
+      },
+      "pseudo": "awa_gourmande"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac211"
+      },
+      "pseudo": "jean_patissier"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1754006400000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac268"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac211"
+      },
+      "pseudo": "jean_patissier"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac214"
+      },
+      "pseudo": "claire_bio"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1768435200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac269"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac214"
+      },
+      "pseudo": "claire_bio"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac211"
+      },
+      "pseudo": "jean_patissier"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1768521600000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac26a"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac212"
+      },
+      "pseudo": "koffi_healthy"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac210"
+      },
+      "pseudo": "fatou_veggie"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1759363200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac26b"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac213"
+      },
+      "pseudo": "aminata_sg"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20f"
+      },
+      "pseudo": "awa_gourmande"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1764547200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac26c"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac215"
+      },
+      "pseudo": "ibrahima_dev"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac212"
+      },
+      "pseudo": "koffi_healthy"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1772323200000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac26d"
+    },
+    "abonne": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac210"
+      },
+      "pseudo": "fatou_veggie"
+    },
+    "suivi": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac212"
+      },
+      "pseudo": "koffi_healthy"
+    },
+    "dateAbonnement": {
+      "$date": {
+        "$numberLong": "1772582400000"
+      }
+    }
+  }
+]

@@ -1,0 +1,288 @@
+[
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac20e"
+    },
+    "pseudo": "moussa_cuisine",
+    "nomAffiche": "Moussa Diop",
+    "email": "moussa.diop@example.sn",
+    "pays": "SN",
+    "ville": "Dakar",
+    "bio": "Chef à domicile, je partage la cuisine sénégalaise de ma mère.",
+    "regimes": [
+      "halal"
+    ],
+    "allergies": [],
+    "dateInscription": {
+      "$date": {
+        "$numberLong": "1741910400000"
+      }
+    },
+    "stats": {
+      "nbAbonnes": {
+        "$numberInt": "7"
+      },
+      "nbAbonnements": {
+        "$numberInt": "0"
+      },
+      "nbRecettes": {
+        "$numberInt": "4"
+      }
+    },
+    "statut": "actif",
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac20f"
+    },
+    "pseudo": "awa_gourmande",
+    "nomAffiche": "Awa Ndiaye",
+    "email": "awa.ndiaye@example.sn",
+    "pays": "SN",
+    "ville": "Thiès",
+    "bio": "Allergique à l'arachide, j'adapte les grands classiques.",
+    "regimes": [
+      "halal"
+    ],
+    "allergies": [
+      "arachides"
+    ],
+    "dateInscription": {
+      "$date": {
+        "$numberLong": "1746144000000"
+      }
+    },
+    "stats": {
+      "nbAbonnes": {
+        "$numberInt": "2"
+      },
+      "nbAbonnements": {
+        "$numberInt": "3"
+      },
+      "nbRecettes": {
+        "$numberInt": "1"
+      }
+    },
+    "statut": "actif",
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac210"
+    },
+    "pseudo": "fatou_veggie",
+    "nomAffiche": "Fatou Sarr",
+    "email": "fatou.sarr@example.sn",
+    "pays": "SN",
+    "ville": "Saint-Louis",
+    "bio": "Végétarienne depuis 2019.",
+    "regimes": [
+      "vegetarien",
+      "halal"
+    ],
+    "allergies": [],
+    "dateInscription": {
+      "$date": {
+        "$numberLong": "1750377600000"
+      }
+    },
+    "stats": {
+      "nbAbonnes": {
+        "$numberInt": "2"
+      },
+      "nbAbonnements": {
+        "$numberInt": "3"
+      },
+      "nbRecettes": {
+        "$numberInt": "1"
+      }
+    },
+    "statut": "actif",
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac211"
+    },
+    "pseudo": "jean_patissier",
+    "nomAffiche": "Jean Martin",
+    "email": "jean.martin@example.fr",
+    "pays": "FR",
+    "ville": "Lyon",
+    "bio": "Pâtissier amateur, curieux de cuisines du monde.",
+    "regimes": [],
+    "allergies": [],
+    "dateInscription": {
+      "$date": {
+        "$numberLong": "1752192000000"
+      }
+    },
+    "stats": {
+      "nbAbonnes": {
+        "$numberInt": "2"
+      },
+      "nbAbonnements": {
+        "$numberInt": "2"
+      },
+      "nbRecettes": {
+        "$numberInt": "2"
+      }
+    },
+    "statut": "actif",
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac212"
+    },
+    "pseudo": "koffi_healthy",
+    "nomAffiche": "Koffi Kouassi",
+    "email": "koffi.k@example.ci",
+    "pays": "CI",
+    "ville": "Abidjan",
+    "bio": "Cuisine végétale et sportive.",
+    "regimes": [
+      "vegan"
+    ],
+    "allergies": [
+      "sesame"
+    ],
+    "dateInscription": {
+      "$date": {
+        "$numberLong": "1756857600000"
+      }
+    },
+    "stats": {
+      "nbAbonnes": {
+        "$numberInt": "2"
+      },
+      "nbAbonnements": {
+        "$numberInt": "2"
+      },
+      "nbRecettes": {
+        "$numberInt": "1"
+      }
+    },
+    "statut": "actif",
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac213"
+    },
+    "pseudo": "aminata_sg",
+    "nomAffiche": "Aminata Ba",
+    "email": "aminata.ba@example.sn",
+    "pays": "SN",
+    "ville": "Dakar",
+    "bio": "Cœliaque et intolérante au lactose.",
+    "regimes": [
+      "halal"
+    ],
+    "allergies": [
+      "gluten",
+      "lait"
+    ],
+    "dateInscription": {
+      "$date": {
+        "$numberLong": "1763424000000"
+      }
+    },
+    "stats": {
+      "nbAbonnes": {
+        "$numberInt": "0"
+      },
+      "nbAbonnements": {
+        "$numberInt": "2"
+      },
+      "nbRecettes": {
+        "$numberInt": "0"
+      }
+    },
+    "statut": "actif",
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac214"
+    },
+    "pseudo": "claire_bio",
+    "nomAffiche": "Claire Dubois",
+    "email": "claire.dubois@example.fr",
+    "pays": "FR",
+    "ville": "Paris",
+    "bio": "Pescétarienne, produits de saison.",
+    "regimes": [
+      "pescetarien"
+    ],
+    "allergies": [
+      "crustaces"
+    ],
+    "dateInscription": {
+      "$date": {
+        "$numberLong": "1767916800000"
+      }
+    },
+    "stats": {
+      "nbAbonnes": {
+        "$numberInt": "1"
+      },
+      "nbAbonnements": {
+        "$numberInt": "2"
+      },
+      "nbRecettes": {
+        "$numberInt": "1"
+      }
+    },
+    "statut": "actif",
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac215"
+    },
+    "pseudo": "ibrahima_dev",
+    "nomAffiche": "Ibrahima Fall",
+    "email": "ibrahima.fall@example.sn",
+    "pays": "SN",
+    "ville": "Ziguinchor",
+    "bio": "Développeur le jour, cuisinier le soir.",
+    "regimes": [],
+    "allergies": [],
+    "dateInscription": {
+      "$date": {
+        "$numberLong": "1772150400000"
+      }
+    },
+    "stats": {
+      "nbAbonnes": {
+        "$numberInt": "0"
+      },
+      "nbAbonnements": {
+        "$numberInt": "2"
+      },
+      "nbRecettes": {
+        "$numberInt": "1"
+      }
+    },
+    "statut": "actif",
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  }
+]

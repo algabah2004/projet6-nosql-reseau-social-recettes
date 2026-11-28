@@ -1,0 +1,2847 @@
+[
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac252"
+    },
+    "titre": "Thiéboudienne (riz au poisson)",
+    "slug": "thieboudienne-riz-au-poisson",
+    "cuisine": "sénégalaise",
+    "description": "Le plat national sénégalais : riz cassé cuit dans un bouillon de poisson et de légumes, servi avec le xooñ.",
+    "ingredients": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac216"
+        },
+        "quantite": {
+          "$numberDouble": "1.2"
+        },
+        "unite": "kg",
+        "preparation": "en darnes",
+        "nom": "Thiof (mérou blanc)",
+        "allergenes": [
+          "poisson"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac21d"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "kg",
+        "preparation": "rincé 3 fois",
+        "nom": "Riz brisé",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac226"
+        },
+        "quantite": {
+          "$numberInt": "20"
+        },
+        "unite": "cl",
+        "nom": "Huile d'arachide",
+        "allergenes": [
+          "arachides"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23a"
+        },
+        "quantite": {
+          "$numberInt": "140"
+        },
+        "unite": "g",
+        "nom": "Concentré de tomate",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac232"
+        },
+        "quantite": {
+          "$numberInt": "3"
+        },
+        "unite": "piece",
+        "preparation": "émincés",
+        "nom": "Oignon",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac233"
+        },
+        "quantite": {
+          "$numberInt": "6"
+        },
+        "unite": "gousse",
+        "nom": "Ail",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac243"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "botte",
+        "nom": "Persil plat",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23d"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "piece",
+        "nom": "Piment antillais",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac234"
+        },
+        "quantite": {
+          "$numberInt": "4"
+        },
+        "unite": "piece",
+        "nom": "Carotte",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac235"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "piece",
+        "preparation": "en quartiers",
+        "nom": "Chou blanc",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac236"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "piece",
+        "nom": "Manioc",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac237"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "piece",
+        "nom": "Aubergine",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac241"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "c_a_cafe",
+        "optionnel": true,
+        "nom": "Nététou (néré fermenté)",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23e"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "pincee",
+        "nom": "Poivre noir",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac240"
+        },
+        "quantite": {
+          "$numberInt": "3"
+        },
+        "unite": "pincee",
+        "nom": "Sel fin",
+        "allergenes": []
+      }
+    ],
+    "etapes": [
+      {
+        "ordre": {
+          "$numberInt": "1"
+        },
+        "texte": "Piler ail, persil, piment et poivre ; farcir les darnes de poisson avec ce rof.",
+        "dureeMin": {
+          "$numberInt": "15"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "2"
+        },
+        "texte": "Faire frire le poisson dans l'huile chaude puis le réserver.",
+        "dureeMin": {
+          "$numberInt": "15"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "3"
+        },
+        "texte": "Faire revenir les oignons et le concentré de tomate dilué jusqu'à caraméliser.",
+        "dureeMin": {
+          "$numberInt": "20"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "4"
+        },
+        "texte": "Ajouter 3 l d'eau, les légumes et le poisson ; cuire à feu moyen.",
+        "dureeMin": {
+          "$numberInt": "45"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "5"
+        },
+        "texte": "Retirer légumes et poisson, cuire le riz dans le bouillon à couvert.",
+        "dureeMin": {
+          "$numberInt": "35"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "6"
+        },
+        "texte": "Servir le riz avec le poisson, les légumes et le xooñ (gratin du fond de la marmite)."
+      }
+    ],
+    "temps": {
+      "preparationMin": {
+        "$numberInt": "45"
+      },
+      "cuissonMin": {
+        "$numberInt": "120"
+      },
+      "totalMin": {
+        "$numberInt": "165"
+      }
+    },
+    "portions": {
+      "$numberInt": "8"
+    },
+    "difficulte": "difficile",
+    "categories": [
+      "plat",
+      "fete"
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.example.sn/recettes/thieb.jpg",
+        "legende": "Thiéboudienne",
+        "principale": true
+      }
+    ],
+    "statut": "publiee",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1768003200000"
+      }
+    },
+    "datePublication": {
+      "$date": {
+        "$numberLong": "1768176000000"
+      }
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "allergenes": [
+      "poisson",
+      "arachides"
+    ],
+    "sansAllergenes": [
+      "gluten",
+      "crustaces",
+      "oeufs",
+      "soja",
+      "lait",
+      "fruits_a_coque",
+      "celeri",
+      "moutarde",
+      "sesame",
+      "sulfites",
+      "lupin",
+      "mollusques"
+    ],
+    "regimesCompatibles": [
+      "pescetarien",
+      "halal",
+      "casher",
+      "sans_porc",
+      "sans_alcool"
+    ],
+    "stats": {
+      "nbNotes": {
+        "$numberInt": "4"
+      },
+      "sommeNotes": {
+        "$numberInt": "19"
+      },
+      "noteMoyenne": {
+        "$numberDouble": "4.75"
+      },
+      "nbCommentaires": {
+        "$numberInt": "8"
+      },
+      "nbSauvegardes": {
+        "$numberInt": "3"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac253"
+    },
+    "titre": "Yassa poulet",
+    "slug": "yassa-poulet",
+    "cuisine": "sénégalaise",
+    "description": "Poulet mariné au citron et à la moutarde, compotée d'oignons confits.",
+    "ingredients": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac219"
+        },
+        "quantite": {
+          "$numberDouble": "1.5"
+        },
+        "unite": "kg",
+        "preparation": "en morceaux",
+        "nom": "Poulet",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac232"
+        },
+        "quantite": {
+          "$numberInt": "8"
+        },
+        "unite": "piece",
+        "preparation": "émincés",
+        "nom": "Oignon",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23c"
+        },
+        "quantite": {
+          "$numberInt": "5"
+        },
+        "unite": "piece",
+        "preparation": "pressés",
+        "nom": "Citron vert",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac242"
+        },
+        "quantite": {
+          "$numberInt": "3"
+        },
+        "unite": "c_a_soupe",
+        "nom": "Moutarde de Dijon",
+        "allergenes": [
+          "moutarde"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac233"
+        },
+        "quantite": {
+          "$numberInt": "4"
+        },
+        "unite": "gousse",
+        "nom": "Ail",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac226"
+        },
+        "quantite": {
+          "$numberInt": "10"
+        },
+        "unite": "cl",
+        "nom": "Huile d'arachide",
+        "allergenes": [
+          "arachides"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23d"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "piece",
+        "nom": "Piment antillais",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23e"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "pincee",
+        "nom": "Poivre noir",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac240"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "pincee",
+        "nom": "Sel fin",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac21d"
+        },
+        "quantite": {
+          "$numberDouble": "0.6"
+        },
+        "unite": "kg",
+        "nom": "Riz brisé",
+        "allergenes": []
+      }
+    ],
+    "etapes": [
+      {
+        "ordre": {
+          "$numberInt": "1"
+        },
+        "texte": "Mariner le poulet avec oignons, citron, moutarde, ail et poivre une nuit au frais.",
+        "dureeMin": {
+          "$numberInt": "10"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "2"
+        },
+        "texte": "Griller les morceaux de poulet au four ou au barbecue.",
+        "dureeMin": {
+          "$numberInt": "25"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "3"
+        },
+        "texte": "Faire confire les oignons de la marinade dans l'huile.",
+        "dureeMin": {
+          "$numberInt": "30"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "4"
+        },
+        "texte": "Remettre le poulet dans la sauce et mijoter ; servir avec le riz blanc.",
+        "dureeMin": {
+          "$numberInt": "20"
+        }
+      }
+    ],
+    "temps": {
+      "preparationMin": {
+        "$numberInt": "20"
+      },
+      "cuissonMin": {
+        "$numberInt": "75"
+      },
+      "reposMin": {
+        "$numberInt": "720"
+      },
+      "totalMin": {
+        "$numberInt": "815"
+      }
+    },
+    "portions": {
+      "$numberInt": "6"
+    },
+    "difficulte": "moyen",
+    "categories": [
+      "plat"
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.example.sn/recettes/yassa.jpg",
+        "principale": true
+      }
+    ],
+    "statut": "publiee",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1769904000000"
+      }
+    },
+    "datePublication": {
+      "$date": {
+        "$numberLong": "1769904000000"
+      }
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "allergenes": [
+      "arachides",
+      "moutarde"
+    ],
+    "sansAllergenes": [
+      "gluten",
+      "crustaces",
+      "oeufs",
+      "poisson",
+      "soja",
+      "lait",
+      "fruits_a_coque",
+      "celeri",
+      "sesame",
+      "sulfites",
+      "lupin",
+      "mollusques"
+    ],
+    "regimesCompatibles": [
+      "halal",
+      "casher",
+      "sans_porc",
+      "sans_alcool"
+    ],
+    "stats": {
+      "nbNotes": {
+        "$numberInt": "3"
+      },
+      "sommeNotes": {
+        "$numberInt": "14"
+      },
+      "noteMoyenne": {
+        "$numberDouble": "4.67"
+      },
+      "nbCommentaires": {
+        "$numberInt": "4"
+      },
+      "nbSauvegardes": {
+        "$numberInt": "3"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac254"
+    },
+    "titre": "Mafé de bœuf",
+    "slug": "mafe-de-boeuf",
+    "cuisine": "sénégalaise",
+    "description": "Ragoût de bœuf onctueux à la pâte d'arachide et aux légumes.",
+    "ingredients": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac21b"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "kg",
+        "preparation": "en cubes",
+        "nom": "Bœuf (paleron)",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac225"
+        },
+        "quantite": {
+          "$numberInt": "250"
+        },
+        "unite": "g",
+        "nom": "Pâte d'arachide",
+        "allergenes": [
+          "arachides"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23a"
+        },
+        "quantite": {
+          "$numberInt": "70"
+        },
+        "unite": "g",
+        "nom": "Concentré de tomate",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac232"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "piece",
+        "nom": "Oignon",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac233"
+        },
+        "quantite": {
+          "$numberInt": "3"
+        },
+        "unite": "gousse",
+        "nom": "Ail",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac234"
+        },
+        "quantite": {
+          "$numberInt": "3"
+        },
+        "unite": "piece",
+        "nom": "Carotte",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac238"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "piece",
+        "nom": "Patate douce",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac235"
+        },
+        "quantite": {
+          "$numberDouble": "0.5"
+        },
+        "unite": "piece",
+        "nom": "Chou blanc",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac226"
+        },
+        "quantite": {
+          "$numberInt": "5"
+        },
+        "unite": "cl",
+        "nom": "Huile d'arachide",
+        "allergenes": [
+          "arachides"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac21d"
+        },
+        "quantite": {
+          "$numberDouble": "0.6"
+        },
+        "unite": "kg",
+        "nom": "Riz brisé",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23d"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "piece",
+        "optionnel": true,
+        "nom": "Piment antillais",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac240"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "pincee",
+        "nom": "Sel fin",
+        "allergenes": []
+      }
+    ],
+    "etapes": [
+      {
+        "ordre": {
+          "$numberInt": "1"
+        },
+        "texte": "Faire dorer la viande dans l'huile avec oignons et ail.",
+        "dureeMin": {
+          "$numberInt": "15"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "2"
+        },
+        "texte": "Ajouter le concentré de tomate puis la pâte d'arachide délayée dans 1,5 l d'eau.",
+        "dureeMin": {
+          "$numberInt": "10"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "3"
+        },
+        "texte": "Ajouter les légumes et laisser mijoter jusqu'à ce que l'huile remonte.",
+        "dureeMin": {
+          "$numberInt": "75"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "4"
+        },
+        "texte": "Servir avec le riz blanc."
+      }
+    ],
+    "temps": {
+      "preparationMin": {
+        "$numberInt": "25"
+      },
+      "cuissonMin": {
+        "$numberInt": "100"
+      },
+      "totalMin": {
+        "$numberInt": "125"
+      }
+    },
+    "portions": {
+      "$numberInt": "6"
+    },
+    "difficulte": "moyen",
+    "categories": [
+      "plat"
+    ],
+    "statut": "publiee",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1772668800000"
+      }
+    },
+    "datePublication": {
+      "$date": {
+        "$numberLong": "1772755200000"
+      }
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "allergenes": [
+      "arachides"
+    ],
+    "sansAllergenes": [
+      "gluten",
+      "crustaces",
+      "oeufs",
+      "poisson",
+      "soja",
+      "lait",
+      "fruits_a_coque",
+      "celeri",
+      "moutarde",
+      "sesame",
+      "sulfites",
+      "lupin",
+      "mollusques"
+    ],
+    "regimesCompatibles": [
+      "halal",
+      "casher",
+      "sans_porc",
+      "sans_alcool"
+    ],
+    "stats": {
+      "nbNotes": {
+        "$numberInt": "2"
+      },
+      "sommeNotes": {
+        "$numberInt": "10"
+      },
+      "noteMoyenne": {
+        "$numberInt": "5"
+      },
+      "nbCommentaires": {
+        "$numberInt": "4"
+      },
+      "nbSauvegardes": {
+        "$numberInt": "1"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac255"
+    },
+    "titre": "Ndambé (haricots niébé)",
+    "slug": "ndambe-haricots-niebe",
+    "cuisine": "sénégalaise",
+    "description": "Le petit-déjeuner de rue dakarois : niébé mijotés, à manger en sandwich.",
+    "ingredients": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac223"
+        },
+        "quantite": {
+          "$numberInt": "500"
+        },
+        "unite": "g",
+        "preparation": "trempés une nuit",
+        "nom": "Haricots niébé",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac232"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "piece",
+        "nom": "Oignon",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23a"
+        },
+        "quantite": {
+          "$numberInt": "70"
+        },
+        "unite": "g",
+        "nom": "Concentré de tomate",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac226"
+        },
+        "quantite": {
+          "$numberInt": "8"
+        },
+        "unite": "cl",
+        "nom": "Huile d'arachide",
+        "allergenes": [
+          "arachides"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23d"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "piece",
+        "nom": "Piment antillais",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac233"
+        },
+        "quantite": {
+          "$numberInt": "3"
+        },
+        "unite": "gousse",
+        "nom": "Ail",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23e"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "pincee",
+        "nom": "Poivre noir",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac240"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "pincee",
+        "nom": "Sel fin",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac222"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "piece",
+        "optionnel": true,
+        "nom": "Baguette de pain",
+        "allergenes": [
+          "gluten"
+        ]
+      }
+    ],
+    "etapes": [
+      {
+        "ordre": {
+          "$numberInt": "1"
+        },
+        "texte": "Cuire les niébé à l'eau jusqu'à ce qu'ils soient tendres.",
+        "dureeMin": {
+          "$numberInt": "60"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "2"
+        },
+        "texte": "Préparer une sauce oignons-tomate-ail dans l'huile.",
+        "dureeMin": {
+          "$numberInt": "15"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "3"
+        },
+        "texte": "Mélanger haricots et sauce, laisser compoter.",
+        "dureeMin": {
+          "$numberInt": "20"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "4"
+        },
+        "texte": "Servir tel quel ou dans une demi-baguette."
+      }
+    ],
+    "temps": {
+      "preparationMin": {
+        "$numberInt": "15"
+      },
+      "cuissonMin": {
+        "$numberInt": "95"
+      },
+      "reposMin": {
+        "$numberInt": "600"
+      },
+      "totalMin": {
+        "$numberInt": "710"
+      }
+    },
+    "portions": {
+      "$numberInt": "4"
+    },
+    "difficulte": "facile",
+    "categories": [
+      "petit_dejeuner",
+      "street_food"
+    ],
+    "statut": "publiee",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1775088000000"
+      }
+    },
+    "datePublication": {
+      "$date": {
+        "$numberLong": "1775088000000"
+      }
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "allergenes": [
+      "gluten",
+      "arachides"
+    ],
+    "sansAllergenes": [
+      "crustaces",
+      "oeufs",
+      "poisson",
+      "soja",
+      "lait",
+      "fruits_a_coque",
+      "celeri",
+      "moutarde",
+      "sesame",
+      "sulfites",
+      "lupin",
+      "mollusques"
+    ],
+    "regimesCompatibles": [
+      "vegetarien",
+      "vegan",
+      "pescetarien",
+      "halal",
+      "casher",
+      "sans_porc",
+      "sans_alcool"
+    ],
+    "stats": {
+      "nbNotes": {
+        "$numberInt": "1"
+      },
+      "sommeNotes": {
+        "$numberInt": "5"
+      },
+      "noteMoyenne": {
+        "$numberInt": "5"
+      },
+      "nbCommentaires": {
+        "$numberInt": "1"
+      },
+      "nbSauvegardes": {
+        "$numberInt": "1"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac256"
+    },
+    "titre": "Thiakry",
+    "slug": "thiakry",
+    "cuisine": "sénégalaise",
+    "description": "Dessert frais de semoule de mil au lait caillé, parfumé à la muscade.",
+    "ingredients": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac21f"
+        },
+        "quantite": {
+          "$numberInt": "400"
+        },
+        "unite": "g",
+        "nom": "Semoule de mil (arraw)",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac22c"
+        },
+        "quantite": {
+          "$numberInt": "1000"
+        },
+        "unite": "g",
+        "nom": "Lait caillé",
+        "allergenes": [
+          "lait"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac22d"
+        },
+        "quantite": {
+          "$numberInt": "200"
+        },
+        "unite": "g",
+        "nom": "Lait concentré sucré",
+        "allergenes": [
+          "lait"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac245"
+        },
+        "quantite": {
+          "$numberInt": "80"
+        },
+        "unite": "g",
+        "nom": "Sucre en poudre",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac246"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "sachet",
+        "nom": "Sucre vanillé",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23f"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "pincee",
+        "nom": "Noix de muscade",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac247"
+        },
+        "quantite": {
+          "$numberInt": "60"
+        },
+        "unite": "g",
+        "optionnel": true,
+        "nom": "Raisins secs",
+        "allergenes": [
+          "sulfites"
+        ]
+      }
+    ],
+    "etapes": [
+      {
+        "ordre": {
+          "$numberInt": "1"
+        },
+        "texte": "Cuire la semoule de mil à la vapeur deux fois, en l'égrenant entre les cuissons.",
+        "dureeMin": {
+          "$numberInt": "40"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "2"
+        },
+        "texte": "Fouetter le lait caillé avec le lait concentré, le sucre et la vanille.",
+        "dureeMin": {
+          "$numberInt": "5"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "3"
+        },
+        "texte": "Mélanger la semoule refroidie à la crème, ajouter muscade et raisins.",
+        "dureeMin": {
+          "$numberInt": "5"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "4"
+        },
+        "texte": "Réserver au frais au moins 2 heures.",
+        "dureeMin": {
+          "$numberInt": "120"
+        }
+      }
+    ],
+    "temps": {
+      "preparationMin": {
+        "$numberInt": "15"
+      },
+      "cuissonMin": {
+        "$numberInt": "40"
+      },
+      "reposMin": {
+        "$numberInt": "120"
+      },
+      "totalMin": {
+        "$numberInt": "175"
+      }
+    },
+    "portions": {
+      "$numberInt": "8"
+    },
+    "difficulte": "facile",
+    "categories": [
+      "dessert",
+      "fete"
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.example.sn/recettes/thiakry.jpg",
+        "principale": true
+      }
+    ],
+    "statut": "publiee",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1773964800000"
+      }
+    },
+    "datePublication": {
+      "$date": {
+        "$numberLong": "1774051200000"
+      }
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20f"
+      },
+      "pseudo": "awa_gourmande"
+    },
+    "allergenes": [
+      "lait",
+      "sulfites"
+    ],
+    "sansAllergenes": [
+      "gluten",
+      "crustaces",
+      "oeufs",
+      "poisson",
+      "arachides",
+      "soja",
+      "fruits_a_coque",
+      "celeri",
+      "moutarde",
+      "sesame",
+      "lupin",
+      "mollusques"
+    ],
+    "regimesCompatibles": [
+      "vegetarien",
+      "pescetarien",
+      "halal",
+      "casher",
+      "sans_porc",
+      "sans_alcool"
+    ],
+    "stats": {
+      "nbNotes": {
+        "$numberInt": "2"
+      },
+      "sommeNotes": {
+        "$numberInt": "9"
+      },
+      "noteMoyenne": {
+        "$numberDouble": "4.5"
+      },
+      "nbCommentaires": {
+        "$numberInt": "3"
+      },
+      "nbSauvegardes": {
+        "$numberInt": "2"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac257"
+    },
+    "titre": "Jus de bissap à la menthe",
+    "slug": "jus-de-bissap-menthe",
+    "cuisine": "sénégalaise",
+    "description": "Infusion glacée de fleurs d'hibiscus, la boisson de toutes les fêtes.",
+    "ingredients": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac24b"
+        },
+        "quantite": {
+          "$numberInt": "150"
+        },
+        "unite": "g",
+        "nom": "Fleurs d'hibiscus séchées (bissap)",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac24c"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "l",
+        "nom": "Eau",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac245"
+        },
+        "quantite": {
+          "$numberInt": "250"
+        },
+        "unite": "g",
+        "nom": "Sucre en poudre",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac244"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "botte",
+        "nom": "Menthe fraîche",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac24a"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "c_a_soupe",
+        "nom": "Eau de fleur d'oranger",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac246"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "sachet",
+        "nom": "Sucre vanillé",
+        "allergenes": []
+      }
+    ],
+    "etapes": [
+      {
+        "ordre": {
+          "$numberInt": "1"
+        },
+        "texte": "Rincer les fleurs, les faire infuser dans l'eau froide avec la menthe.",
+        "dureeMin": {
+          "$numberInt": "60"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "2"
+        },
+        "texte": "Filtrer, sucrer et parfumer à la fleur d'oranger et à la vanille."
+      },
+      {
+        "ordre": {
+          "$numberInt": "3"
+        },
+        "texte": "Servir très frais.",
+        "dureeMin": {
+          "$numberInt": "60"
+        }
+      }
+    ],
+    "temps": {
+      "preparationMin": {
+        "$numberInt": "10"
+      },
+      "cuissonMin": {
+        "$numberInt": "0"
+      },
+      "reposMin": {
+        "$numberInt": "120"
+      },
+      "totalMin": {
+        "$numberInt": "130"
+      }
+    },
+    "portions": {
+      "$numberInt": "10"
+    },
+    "difficulte": "facile",
+    "categories": [
+      "boisson",
+      "fete"
+    ],
+    "statut": "publiee",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1771027200000"
+      }
+    },
+    "datePublication": {
+      "$date": {
+        "$numberLong": "1771027200000"
+      }
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac210"
+      },
+      "pseudo": "fatou_veggie"
+    },
+    "allergenes": [],
+    "sansAllergenes": [
+      "gluten",
+      "crustaces",
+      "oeufs",
+      "poisson",
+      "arachides",
+      "soja",
+      "lait",
+      "fruits_a_coque",
+      "celeri",
+      "moutarde",
+      "sesame",
+      "sulfites",
+      "lupin",
+      "mollusques"
+    ],
+    "regimesCompatibles": [
+      "vegetarien",
+      "vegan",
+      "pescetarien",
+      "halal",
+      "casher",
+      "sans_porc",
+      "sans_alcool"
+    ],
+    "stats": {
+      "nbNotes": {
+        "$numberInt": "3"
+      },
+      "sommeNotes": {
+        "$numberInt": "14"
+      },
+      "noteMoyenne": {
+        "$numberDouble": "4.67"
+      },
+      "nbCommentaires": {
+        "$numberInt": "3"
+      },
+      "nbSauvegardes": {
+        "$numberInt": "4"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac258"
+    },
+    "titre": "Pastels au thon",
+    "slug": "pastels-au-thon",
+    "cuisine": "sénégalaise",
+    "description": "Chaussons frits farcis au thon pimenté, servis avec une sauce tomate.",
+    "ingredients": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac220"
+        },
+        "quantite": {
+          "$numberInt": "500"
+        },
+        "unite": "g",
+        "nom": "Farine de blé T55",
+        "allergenes": [
+          "gluten"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac24d"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "sachet",
+        "nom": "Levure chimique",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac230"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "piece",
+        "nom": "Œuf",
+        "allergenes": [
+          "oeufs"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac217"
+        },
+        "quantite": {
+          "$numberInt": "280"
+        },
+        "unite": "g",
+        "nom": "Thon en conserve",
+        "allergenes": [
+          "poisson"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac232"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "piece",
+        "preparation": "hachés",
+        "nom": "Oignon",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac243"
+        },
+        "quantite": {
+          "$numberDouble": "0.5"
+        },
+        "unite": "botte",
+        "nom": "Persil plat",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23d"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "piece",
+        "nom": "Piment antillais",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac227"
+        },
+        "quantite": {
+          "$numberInt": "50"
+        },
+        "unite": "cl",
+        "preparation": "pour la friture",
+        "nom": "Huile de tournesol",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac240"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "pincee",
+        "nom": "Sel fin",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23e"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "pincee",
+        "nom": "Poivre noir",
+        "allergenes": []
+      }
+    ],
+    "etapes": [
+      {
+        "ordre": {
+          "$numberInt": "1"
+        },
+        "texte": "Préparer une pâte ferme avec farine, levure, œuf, sel et eau ; reposer 30 min.",
+        "dureeMin": {
+          "$numberInt": "15"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "2"
+        },
+        "texte": "Faire revenir oignons, thon émietté, persil et piment.",
+        "dureeMin": {
+          "$numberInt": "10"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "3"
+        },
+        "texte": "Étaler finement la pâte, découper des disques, garnir et souder en demi-lune."
+      },
+      {
+        "ordre": {
+          "$numberInt": "4"
+        },
+        "texte": "Frire dans l'huile chaude jusqu'à coloration dorée.",
+        "dureeMin": {
+          "$numberInt": "20"
+        }
+      }
+    ],
+    "temps": {
+      "preparationMin": {
+        "$numberInt": "45"
+      },
+      "cuissonMin": {
+        "$numberInt": "30"
+      },
+      "reposMin": {
+        "$numberInt": "30"
+      },
+      "totalMin": {
+        "$numberInt": "105"
+      }
+    },
+    "portions": {
+      "$numberInt": "6"
+    },
+    "difficulte": "moyen",
+    "categories": [
+      "entree",
+      "street_food"
+    ],
+    "statut": "publiee",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1777075200000"
+      }
+    },
+    "datePublication": {
+      "$date": {
+        "$numberLong": "1777161600000"
+      }
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac215"
+      },
+      "pseudo": "ibrahima_dev"
+    },
+    "allergenes": [
+      "gluten",
+      "oeufs",
+      "poisson"
+    ],
+    "sansAllergenes": [
+      "crustaces",
+      "arachides",
+      "soja",
+      "lait",
+      "fruits_a_coque",
+      "celeri",
+      "moutarde",
+      "sesame",
+      "sulfites",
+      "lupin",
+      "mollusques"
+    ],
+    "regimesCompatibles": [
+      "pescetarien",
+      "halal",
+      "casher",
+      "sans_porc",
+      "sans_alcool"
+    ],
+    "stats": {
+      "nbNotes": {
+        "$numberInt": "1"
+      },
+      "sommeNotes": {
+        "$numberInt": "4"
+      },
+      "noteMoyenne": {
+        "$numberInt": "4"
+      },
+      "nbCommentaires": {
+        "$numberInt": "2"
+      },
+      "nbSauvegardes": {
+        "$numberInt": "1"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac259"
+    },
+    "titre": "Quiche lorraine",
+    "slug": "quiche-lorraine",
+    "cuisine": "française",
+    "description": "La vraie quiche : pâte brisée maison, lardons, crème et œufs, sans fromage.",
+    "ingredients": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac220"
+        },
+        "quantite": {
+          "$numberInt": "250"
+        },
+        "unite": "g",
+        "nom": "Farine de blé T55",
+        "allergenes": [
+          "gluten"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac229"
+        },
+        "quantite": {
+          "$numberInt": "125"
+        },
+        "unite": "g",
+        "preparation": "froid, en dés",
+        "nom": "Beurre doux",
+        "allergenes": [
+          "lait"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac230"
+        },
+        "quantite": {
+          "$numberInt": "4"
+        },
+        "unite": "piece",
+        "nom": "Œuf",
+        "allergenes": [
+          "oeufs"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac22e"
+        },
+        "quantite": {
+          "$numberInt": "30"
+        },
+        "unite": "cl",
+        "nom": "Crème fraîche épaisse",
+        "allergenes": [
+          "lait"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac22b"
+        },
+        "quantite": {
+          "$numberInt": "100"
+        },
+        "unite": "ml",
+        "nom": "Lait entier",
+        "allergenes": [
+          "lait"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac21c"
+        },
+        "quantite": {
+          "$numberInt": "200"
+        },
+        "unite": "g",
+        "nom": "Lardons fumés (porc)",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23f"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "pincee",
+        "nom": "Noix de muscade",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac240"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "pincee",
+        "nom": "Sel fin",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23e"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "pincee",
+        "nom": "Poivre noir",
+        "allergenes": []
+      }
+    ],
+    "etapes": [
+      {
+        "ordre": {
+          "$numberInt": "1"
+        },
+        "texte": "Sabler farine et beurre, ajouter un jaune et un peu d'eau ; reposer 1 h.",
+        "dureeMin": {
+          "$numberInt": "15"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "2"
+        },
+        "texte": "Foncer le moule et cuire la pâte à blanc.",
+        "dureeMin": {
+          "$numberInt": "15"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "3"
+        },
+        "texte": "Faire revenir les lardons, battre œufs, crème, lait, muscade.",
+        "dureeMin": {
+          "$numberInt": "10"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "4"
+        },
+        "texte": "Garnir et cuire 30 min à 180 °C.",
+        "dureeMin": {
+          "$numberInt": "30"
+        }
+      }
+    ],
+    "temps": {
+      "preparationMin": {
+        "$numberInt": "30"
+      },
+      "cuissonMin": {
+        "$numberInt": "45"
+      },
+      "reposMin": {
+        "$numberInt": "60"
+      },
+      "totalMin": {
+        "$numberInt": "135"
+      }
+    },
+    "portions": {
+      "$numberInt": "6"
+    },
+    "difficulte": "moyen",
+    "categories": [
+      "plat",
+      "entree"
+    ],
+    "statut": "publiee",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1769299200000"
+      }
+    },
+    "datePublication": {
+      "$date": {
+        "$numberLong": "1769299200000"
+      }
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac211"
+      },
+      "pseudo": "jean_patissier"
+    },
+    "allergenes": [
+      "gluten",
+      "oeufs",
+      "lait"
+    ],
+    "sansAllergenes": [
+      "crustaces",
+      "poisson",
+      "arachides",
+      "soja",
+      "fruits_a_coque",
+      "celeri",
+      "moutarde",
+      "sesame",
+      "sulfites",
+      "lupin",
+      "mollusques"
+    ],
+    "regimesCompatibles": [
+      "sans_alcool"
+    ],
+    "stats": {
+      "nbNotes": {
+        "$numberInt": "2"
+      },
+      "sommeNotes": {
+        "$numberInt": "7"
+      },
+      "noteMoyenne": {
+        "$numberDouble": "3.5"
+      },
+      "nbCommentaires": {
+        "$numberInt": "2"
+      },
+      "nbSauvegardes": {
+        "$numberInt": "0"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac25a"
+    },
+    "titre": "Crêpes de la Chandeleur",
+    "slug": "crepes-chandeleur",
+    "cuisine": "française",
+    "description": "Pâte à crêpes fine et légère, parfumée à la fleur d'oranger.",
+    "ingredients": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac220"
+        },
+        "quantite": {
+          "$numberInt": "250"
+        },
+        "unite": "g",
+        "nom": "Farine de blé T55",
+        "allergenes": [
+          "gluten"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac230"
+        },
+        "quantite": {
+          "$numberInt": "4"
+        },
+        "unite": "piece",
+        "nom": "Œuf",
+        "allergenes": [
+          "oeufs"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac22b"
+        },
+        "quantite": {
+          "$numberInt": "500"
+        },
+        "unite": "ml",
+        "nom": "Lait entier",
+        "allergenes": [
+          "lait"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac245"
+        },
+        "quantite": {
+          "$numberInt": "30"
+        },
+        "unite": "g",
+        "nom": "Sucre en poudre",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac229"
+        },
+        "quantite": {
+          "$numberInt": "50"
+        },
+        "unite": "g",
+        "preparation": "fondu",
+        "nom": "Beurre doux",
+        "allergenes": [
+          "lait"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac240"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "pincee",
+        "nom": "Sel fin",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac24a"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "c_a_soupe",
+        "optionnel": true,
+        "nom": "Eau de fleur d'oranger",
+        "allergenes": []
+      }
+    ],
+    "etapes": [
+      {
+        "ordre": {
+          "$numberInt": "1"
+        },
+        "texte": "Mélanger farine, sucre et sel, creuser un puits et ajouter les œufs."
+      },
+      {
+        "ordre": {
+          "$numberInt": "2"
+        },
+        "texte": "Verser le lait progressivement en fouettant, puis le beurre fondu."
+      },
+      {
+        "ordre": {
+          "$numberInt": "3"
+        },
+        "texte": "Laisser reposer la pâte 1 h.",
+        "dureeMin": {
+          "$numberInt": "60"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "4"
+        },
+        "texte": "Cuire les crêpes une à une dans une poêle chaude beurrée.",
+        "dureeMin": {
+          "$numberInt": "30"
+        }
+      }
+    ],
+    "temps": {
+      "preparationMin": {
+        "$numberInt": "10"
+      },
+      "cuissonMin": {
+        "$numberInt": "30"
+      },
+      "reposMin": {
+        "$numberInt": "60"
+      },
+      "totalMin": {
+        "$numberInt": "100"
+      }
+    },
+    "portions": {
+      "$numberInt": "6"
+    },
+    "difficulte": "facile",
+    "categories": [
+      "dessert",
+      "gouter"
+    ],
+    "statut": "publiee",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1769990400000"
+      }
+    },
+    "datePublication": {
+      "$date": {
+        "$numberLong": "1769990400000"
+      }
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac211"
+      },
+      "pseudo": "jean_patissier"
+    },
+    "allergenes": [
+      "gluten",
+      "oeufs",
+      "lait"
+    ],
+    "sansAllergenes": [
+      "crustaces",
+      "poisson",
+      "arachides",
+      "soja",
+      "fruits_a_coque",
+      "celeri",
+      "moutarde",
+      "sesame",
+      "sulfites",
+      "lupin",
+      "mollusques"
+    ],
+    "regimesCompatibles": [
+      "vegetarien",
+      "pescetarien",
+      "halal",
+      "casher",
+      "sans_porc",
+      "sans_alcool"
+    ],
+    "stats": {
+      "nbNotes": {
+        "$numberInt": "2"
+      },
+      "sommeNotes": {
+        "$numberInt": "10"
+      },
+      "noteMoyenne": {
+        "$numberInt": "5"
+      },
+      "nbCommentaires": {
+        "$numberInt": "3"
+      },
+      "nbSauvegardes": {
+        "$numberInt": "0"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac25b"
+    },
+    "titre": "Fondant au chocolat et amande",
+    "slug": "fondant-chocolat-amande",
+    "cuisine": "française",
+    "description": "Cœur coulant, poudre d'amande pour le moelleux. Recette en cours de test.",
+    "ingredients": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac24f"
+        },
+        "quantite": {
+          "$numberInt": "200"
+        },
+        "unite": "g",
+        "nom": "Chocolat noir 70 %",
+        "allergenes": [
+          "soja"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac229"
+        },
+        "quantite": {
+          "$numberInt": "150"
+        },
+        "unite": "g",
+        "nom": "Beurre doux",
+        "allergenes": [
+          "lait"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac230"
+        },
+        "quantite": {
+          "$numberInt": "4"
+        },
+        "unite": "piece",
+        "nom": "Œuf",
+        "allergenes": [
+          "oeufs"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac245"
+        },
+        "quantite": {
+          "$numberInt": "120"
+        },
+        "unite": "g",
+        "nom": "Sucre en poudre",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac220"
+        },
+        "quantite": {
+          "$numberInt": "40"
+        },
+        "unite": "g",
+        "nom": "Farine de blé T55",
+        "allergenes": [
+          "gluten"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac250"
+        },
+        "quantite": {
+          "$numberInt": "50"
+        },
+        "unite": "g",
+        "nom": "Poudre d'amande",
+        "allergenes": [
+          "fruits_a_coque"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac240"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "pincee",
+        "nom": "Sel fin",
+        "allergenes": []
+      }
+    ],
+    "etapes": [
+      {
+        "ordre": {
+          "$numberInt": "1"
+        },
+        "texte": "Fondre chocolat et beurre au bain-marie.",
+        "dureeMin": {
+          "$numberInt": "10"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "2"
+        },
+        "texte": "Blanchir œufs et sucre, incorporer le chocolat."
+      },
+      {
+        "ordre": {
+          "$numberInt": "3"
+        },
+        "texte": "Ajouter farine et poudre d'amande."
+      },
+      {
+        "ordre": {
+          "$numberInt": "4"
+        },
+        "texte": "Cuire 12 min à 200 °C.",
+        "dureeMin": {
+          "$numberInt": "12"
+        }
+      }
+    ],
+    "temps": {
+      "preparationMin": {
+        "$numberInt": "15"
+      },
+      "cuissonMin": {
+        "$numberInt": "12"
+      },
+      "totalMin": {
+        "$numberInt": "27"
+      }
+    },
+    "portions": {
+      "$numberInt": "6"
+    },
+    "difficulte": "facile",
+    "categories": [
+      "dessert"
+    ],
+    "statut": "brouillon",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1793318400000"
+      }
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac211"
+      },
+      "pseudo": "jean_patissier"
+    },
+    "allergenes": [
+      "gluten",
+      "oeufs",
+      "soja",
+      "lait",
+      "fruits_a_coque"
+    ],
+    "sansAllergenes": [
+      "crustaces",
+      "poisson",
+      "arachides",
+      "celeri",
+      "moutarde",
+      "sesame",
+      "sulfites",
+      "lupin",
+      "mollusques"
+    ],
+    "regimesCompatibles": [
+      "vegetarien",
+      "pescetarien",
+      "halal",
+      "casher",
+      "sans_porc",
+      "sans_alcool"
+    ],
+    "stats": {
+      "nbNotes": {
+        "$numberInt": "0"
+      },
+      "sommeNotes": {
+        "$numberInt": "0"
+      },
+      "noteMoyenne": {
+        "$numberInt": "0"
+      },
+      "nbCommentaires": {
+        "$numberInt": "0"
+      },
+      "nbSauvegardes": {
+        "$numberInt": "0"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac25c"
+    },
+    "titre": "Salade de quinoa et pois chiches",
+    "slug": "salade-quinoa-pois-chiches",
+    "cuisine": "fusion",
+    "description": "Bol complet et vegan, riche en protéines végétales.",
+    "ingredients": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac21e"
+        },
+        "quantite": {
+          "$numberInt": "200"
+        },
+        "unite": "g",
+        "nom": "Quinoa",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac224"
+        },
+        "quantite": {
+          "$numberInt": "250"
+        },
+        "unite": "g",
+        "nom": "Pois chiches cuits",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23b"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "piece",
+        "preparation": "en dés",
+        "nom": "Concombre",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac239"
+        },
+        "quantite": {
+          "$numberInt": "3"
+        },
+        "unite": "piece",
+        "nom": "Tomate",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23c"
+        },
+        "quantite": {
+          "$numberInt": "2"
+        },
+        "unite": "piece",
+        "nom": "Citron vert",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac228"
+        },
+        "quantite": {
+          "$numberInt": "3"
+        },
+        "unite": "c_a_soupe",
+        "nom": "Huile d'olive",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac243"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "botte",
+        "nom": "Persil plat",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac249"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "c_a_soupe",
+        "preparation": "torréfiées",
+        "optionnel": true,
+        "nom": "Graines de sésame",
+        "allergenes": [
+          "sesame"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac240"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "pincee",
+        "nom": "Sel fin",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23e"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "pincee",
+        "nom": "Poivre noir",
+        "allergenes": []
+      }
+    ],
+    "etapes": [
+      {
+        "ordre": {
+          "$numberInt": "1"
+        },
+        "texte": "Rincer et cuire le quinoa 12 min à l'eau salée, laisser refroidir.",
+        "dureeMin": {
+          "$numberInt": "15"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "2"
+        },
+        "texte": "Couper concombre et tomates, ciseler le persil."
+      },
+      {
+        "ordre": {
+          "$numberInt": "3"
+        },
+        "texte": "Mélanger avec les pois chiches, assaisonner citron-huile d'olive, parsemer de sésame."
+      }
+    ],
+    "temps": {
+      "preparationMin": {
+        "$numberInt": "15"
+      },
+      "cuissonMin": {
+        "$numberInt": "15"
+      },
+      "totalMin": {
+        "$numberInt": "30"
+      }
+    },
+    "portions": {
+      "$numberInt": "4"
+    },
+    "difficulte": "facile",
+    "categories": [
+      "entree",
+      "plat"
+    ],
+    "statut": "publiee",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1778371200000"
+      }
+    },
+    "datePublication": {
+      "$date": {
+        "$numberLong": "1778371200000"
+      }
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac212"
+      },
+      "pseudo": "koffi_healthy"
+    },
+    "allergenes": [
+      "sesame"
+    ],
+    "sansAllergenes": [
+      "gluten",
+      "crustaces",
+      "oeufs",
+      "poisson",
+      "arachides",
+      "soja",
+      "lait",
+      "fruits_a_coque",
+      "celeri",
+      "moutarde",
+      "sulfites",
+      "lupin",
+      "mollusques"
+    ],
+    "regimesCompatibles": [
+      "vegetarien",
+      "vegan",
+      "pescetarien",
+      "halal",
+      "casher",
+      "sans_porc",
+      "sans_alcool"
+    ],
+    "stats": {
+      "nbNotes": {
+        "$numberInt": "1"
+      },
+      "sommeNotes": {
+        "$numberInt": "5"
+      },
+      "noteMoyenne": {
+        "$numberInt": "5"
+      },
+      "nbCommentaires": {
+        "$numberInt": "1"
+      },
+      "nbSauvegardes": {
+        "$numberInt": "2"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac25d"
+    },
+    "titre": "Crevettes sautées à l'ail et au vin blanc",
+    "slug": "crevettes-ail-vin-blanc",
+    "cuisine": "française",
+    "description": "Plat express de bistrot, prêt en 15 minutes.",
+    "ingredients": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac218"
+        },
+        "quantite": {
+          "$numberInt": "400"
+        },
+        "unite": "g",
+        "nom": "Crevettes décortiquées",
+        "allergenes": [
+          "crustaces"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac233"
+        },
+        "quantite": {
+          "$numberInt": "4"
+        },
+        "unite": "gousse",
+        "preparation": "hachées",
+        "nom": "Ail",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac229"
+        },
+        "quantite": {
+          "$numberInt": "40"
+        },
+        "unite": "g",
+        "nom": "Beurre doux",
+        "allergenes": [
+          "lait"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac243"
+        },
+        "quantite": {
+          "$numberDouble": "0.5"
+        },
+        "unite": "botte",
+        "nom": "Persil plat",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23c"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "piece",
+        "nom": "Citron vert",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac24e"
+        },
+        "quantite": {
+          "$numberInt": "10"
+        },
+        "unite": "cl",
+        "nom": "Vin blanc sec",
+        "allergenes": [
+          "sulfites"
+        ]
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23d"
+        },
+        "quantite": {
+          "$numberDouble": "0.5"
+        },
+        "unite": "piece",
+        "optionnel": true,
+        "nom": "Piment antillais",
+        "allergenes": []
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac240"
+        },
+        "quantite": {
+          "$numberInt": "1"
+        },
+        "unite": "pincee",
+        "nom": "Sel fin",
+        "allergenes": []
+      }
+    ],
+    "etapes": [
+      {
+        "ordre": {
+          "$numberInt": "1"
+        },
+        "texte": "Faire mousser le beurre, ajouter l'ail.",
+        "dureeMin": {
+          "$numberInt": "2"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "2"
+        },
+        "texte": "Saisir les crevettes 2 min de chaque côté.",
+        "dureeMin": {
+          "$numberInt": "4"
+        }
+      },
+      {
+        "ordre": {
+          "$numberInt": "3"
+        },
+        "texte": "Déglacer au vin blanc, réduire, finir avec persil et citron.",
+        "dureeMin": {
+          "$numberInt": "4"
+        }
+      }
+    ],
+    "temps": {
+      "preparationMin": {
+        "$numberInt": "5"
+      },
+      "cuissonMin": {
+        "$numberInt": "10"
+      },
+      "totalMin": {
+        "$numberInt": "15"
+      }
+    },
+    "portions": {
+      "$numberInt": "2"
+    },
+    "difficulte": "facile",
+    "categories": [
+      "plat"
+    ],
+    "statut": "publiee",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1780444800000"
+      }
+    },
+    "datePublication": {
+      "$date": {
+        "$numberLong": "1780444800000"
+      }
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac214"
+      },
+      "pseudo": "claire_bio"
+    },
+    "allergenes": [
+      "crustaces",
+      "lait",
+      "sulfites"
+    ],
+    "sansAllergenes": [
+      "gluten",
+      "oeufs",
+      "poisson",
+      "arachides",
+      "soja",
+      "fruits_a_coque",
+      "celeri",
+      "moutarde",
+      "sesame",
+      "lupin",
+      "mollusques"
+    ],
+    "regimesCompatibles": [
+      "pescetarien",
+      "sans_porc"
+    ],
+    "stats": {
+      "nbNotes": {
+        "$numberInt": "1"
+      },
+      "sommeNotes": {
+        "$numberInt": "5"
+      },
+      "noteMoyenne": {
+        "$numberInt": "5"
+      },
+      "nbCommentaires": {
+        "$numberInt": "1"
+      },
+      "nbSauvegardes": {
+        "$numberInt": "0"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  }
+]

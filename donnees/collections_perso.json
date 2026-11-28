@@ -1,0 +1,357 @@
+[
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac28e"
+    },
+    "proprietaire": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20f"
+      },
+      "pseudo": "awa_gourmande"
+    },
+    "nom": "Sans arachide",
+    "description": "Classiques sénégalais adaptables sans arachide",
+    "visibilite": "public",
+    "recettes": [
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac252"
+        },
+        "titre": "Thiéboudienne (riz au poisson)",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1775001600000"
+          }
+        },
+        "photoUrl": "https://cdn.example.sn/recettes/thieb.jpg"
+      },
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac253"
+        },
+        "titre": "Yassa poulet",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1775001600000"
+          }
+        },
+        "photoUrl": "https://cdn.example.sn/recettes/yassa.jpg"
+      },
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac256"
+        },
+        "titre": "Thiakry",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1775001600000"
+          }
+        },
+        "photoUrl": "https://cdn.example.sn/recettes/thiakry.jpg"
+      },
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac257"
+        },
+        "titre": "Jus de bissap à la menthe",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1775001600000"
+          }
+        }
+      }
+    ],
+    "nbRecettes": {
+      "$numberInt": "4"
+    },
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1775001600000"
+      }
+    },
+    "dateMaj": {
+      "$date": {
+        "$numberLong": "1775001600000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac28f"
+    },
+    "proprietaire": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac210"
+      },
+      "pseudo": "fatou_veggie"
+    },
+    "nom": "Ftour du Ramadan",
+    "description": "Pour rompre le jeûne",
+    "visibilite": "public",
+    "recettes": [
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac257"
+        },
+        "titre": "Jus de bissap à la menthe",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1771372800000"
+          }
+        }
+      },
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac256"
+        },
+        "titre": "Thiakry",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1771372800000"
+          }
+        },
+        "photoUrl": "https://cdn.example.sn/recettes/thiakry.jpg"
+      },
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac258"
+        },
+        "titre": "Pastels au thon",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1771372800000"
+          }
+        }
+      },
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac255"
+        },
+        "titre": "Ndambé (haricots niébé)",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1771372800000"
+          }
+        }
+      }
+    ],
+    "nbRecettes": {
+      "$numberInt": "4"
+    },
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1771372800000"
+      }
+    },
+    "dateMaj": {
+      "$date": {
+        "$numberLong": "1771372800000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac290"
+    },
+    "proprietaire": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac211"
+      },
+      "pseudo": "jean_patissier"
+    },
+    "nom": "À tester : cuisine sénégalaise",
+    "description": "Liste perso",
+    "visibilite": "prive",
+    "recettes": [
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac252"
+        },
+        "titre": "Thiéboudienne (riz au poisson)",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1768262400000"
+          }
+        },
+        "photoUrl": "https://cdn.example.sn/recettes/thieb.jpg"
+      },
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac254"
+        },
+        "titre": "Mafé de bœuf",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1768262400000"
+          }
+        }
+      },
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac253"
+        },
+        "titre": "Yassa poulet",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1768262400000"
+          }
+        },
+        "photoUrl": "https://cdn.example.sn/recettes/yassa.jpg"
+      }
+    ],
+    "nbRecettes": {
+      "$numberInt": "3"
+    },
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1768262400000"
+      }
+    },
+    "dateMaj": {
+      "$date": {
+        "$numberLong": "1768262400000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac291"
+    },
+    "proprietaire": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac213"
+      },
+      "pseudo": "aminata_sg"
+    },
+    "nom": "Sans gluten ni lactose",
+    "description": "Testées et approuvées",
+    "visibilite": "public",
+    "recettes": [
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac252"
+        },
+        "titre": "Thiéboudienne (riz au poisson)",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1772409600000"
+          }
+        },
+        "photoUrl": "https://cdn.example.sn/recettes/thieb.jpg"
+      },
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac253"
+        },
+        "titre": "Yassa poulet",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1772409600000"
+          }
+        },
+        "photoUrl": "https://cdn.example.sn/recettes/yassa.jpg"
+      },
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac257"
+        },
+        "titre": "Jus de bissap à la menthe",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1772409600000"
+          }
+        }
+      },
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac25c"
+        },
+        "titre": "Salade de quinoa et pois chiches",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1772409600000"
+          }
+        }
+      }
+    ],
+    "nbRecettes": {
+      "$numberInt": "4"
+    },
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1772409600000"
+      }
+    },
+    "dateMaj": {
+      "$date": {
+        "$numberLong": "1772409600000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac292"
+    },
+    "proprietaire": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac212"
+      },
+      "pseudo": "koffi_healthy"
+    },
+    "nom": "100 % végétal",
+    "description": "Recettes vegan",
+    "visibilite": "public",
+    "recettes": [
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac25c"
+        },
+        "titre": "Salade de quinoa et pois chiches",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1778544000000"
+          }
+        }
+      },
+      {
+        "recetteId": {
+          "$oid": "6b08b18c6f6dee98cfaac257"
+        },
+        "titre": "Jus de bissap à la menthe",
+        "dateAjout": {
+          "$date": {
+            "$numberLong": "1778544000000"
+          }
+        }
+      }
+    ],
+    "nbRecettes": {
+      "$numberInt": "2"
+    },
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1778544000000"
+      }
+    },
+    "dateMaj": {
+      "$date": {
+        "$numberLong": "1778544000000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  }
+]

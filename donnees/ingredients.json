@@ -1,0 +1,1114 @@
+[
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac216"
+    },
+    "nom": "Thiof (mérou blanc)",
+    "nomNormalise": "thiof",
+    "categorie": "poisson",
+    "uniteParDefaut": "kg",
+    "allergenes": [
+      "poisson"
+    ],
+    "regimesIncompatibles": [
+      "vegetarien",
+      "vegan"
+    ],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac217"
+    },
+    "nom": "Thon en conserve",
+    "nomNormalise": "thon",
+    "categorie": "poisson",
+    "uniteParDefaut": "g",
+    "allergenes": [
+      "poisson"
+    ],
+    "regimesIncompatibles": [
+      "vegetarien",
+      "vegan"
+    ],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac218"
+    },
+    "nom": "Crevettes décortiquées",
+    "nomNormalise": "crevette",
+    "categorie": "fruit_de_mer",
+    "uniteParDefaut": "g",
+    "allergenes": [
+      "crustaces"
+    ],
+    "regimesIncompatibles": [
+      "vegetarien",
+      "vegan",
+      "casher"
+    ],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac219"
+    },
+    "nom": "Poulet",
+    "nomNormalise": "poulet",
+    "categorie": "volaille",
+    "uniteParDefaut": "kg",
+    "allergenes": [],
+    "regimesIncompatibles": [
+      "vegetarien",
+      "vegan",
+      "pescetarien"
+    ],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac21a"
+    },
+    "nom": "Blanc de dinde fumé",
+    "nomNormalise": "blanc_dinde",
+    "categorie": "volaille",
+    "uniteParDefaut": "g",
+    "allergenes": [],
+    "regimesIncompatibles": [
+      "vegetarien",
+      "vegan",
+      "pescetarien"
+    ],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac21b"
+    },
+    "nom": "Bœuf (paleron)",
+    "nomNormalise": "boeuf",
+    "categorie": "viande",
+    "uniteParDefaut": "kg",
+    "allergenes": [],
+    "regimesIncompatibles": [
+      "vegetarien",
+      "vegan",
+      "pescetarien"
+    ],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac21c"
+    },
+    "nom": "Lardons fumés (porc)",
+    "nomNormalise": "lardons",
+    "categorie": "viande",
+    "uniteParDefaut": "g",
+    "allergenes": [],
+    "regimesIncompatibles": [
+      "vegetarien",
+      "vegan",
+      "pescetarien",
+      "halal",
+      "casher",
+      "sans_porc"
+    ],
+    "substituts": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac21a"
+        },
+        "nom": "Blanc de dinde fumé",
+        "ratio": {
+          "$numberInt": "1"
+        },
+        "note": "Version halal"
+      }
+    ],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac21d"
+    },
+    "nom": "Riz brisé",
+    "nomNormalise": "riz_brise",
+    "categorie": "cereale",
+    "uniteParDefaut": "kg",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac21e"
+    },
+    "nom": "Quinoa",
+    "nomNormalise": "quinoa",
+    "categorie": "cereale",
+    "uniteParDefaut": "g",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac21f"
+    },
+    "nom": "Semoule de mil (arraw)",
+    "nomNormalise": "semoule_mil",
+    "categorie": "cereale",
+    "uniteParDefaut": "g",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac220"
+    },
+    "nom": "Farine de blé T55",
+    "nomNormalise": "farine_ble",
+    "categorie": "cereale",
+    "uniteParDefaut": "g",
+    "allergenes": [
+      "gluten"
+    ],
+    "regimesIncompatibles": [],
+    "substituts": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac221"
+        },
+        "nom": "Farine de riz",
+        "ratio": {
+          "$numberInt": "1"
+        },
+        "note": "Ajouter 1 c. à café de fécule pour le liant"
+      }
+    ],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac221"
+    },
+    "nom": "Farine de riz",
+    "nomNormalise": "farine_riz",
+    "categorie": "cereale",
+    "uniteParDefaut": "g",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac222"
+    },
+    "nom": "Baguette de pain",
+    "nomNormalise": "baguette",
+    "categorie": "cereale",
+    "uniteParDefaut": "piece",
+    "allergenes": [
+      "gluten"
+    ],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac223"
+    },
+    "nom": "Haricots niébé",
+    "nomNormalise": "niebe",
+    "categorie": "legumineuse",
+    "uniteParDefaut": "g",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac224"
+    },
+    "nom": "Pois chiches cuits",
+    "nomNormalise": "pois_chiches",
+    "categorie": "legumineuse",
+    "uniteParDefaut": "g",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac225"
+    },
+    "nom": "Pâte d'arachide",
+    "nomNormalise": "pate_arachide",
+    "categorie": "condiment",
+    "uniteParDefaut": "g",
+    "allergenes": [
+      "arachides"
+    ],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac226"
+    },
+    "nom": "Huile d'arachide",
+    "nomNormalise": "huile_arachide",
+    "categorie": "matiere_grasse",
+    "uniteParDefaut": "cl",
+    "allergenes": [
+      "arachides"
+    ],
+    "regimesIncompatibles": [],
+    "substituts": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac227"
+        },
+        "nom": "Huile de tournesol",
+        "ratio": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac227"
+    },
+    "nom": "Huile de tournesol",
+    "nomNormalise": "huile_tournesol",
+    "categorie": "matiere_grasse",
+    "uniteParDefaut": "cl",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac228"
+    },
+    "nom": "Huile d'olive",
+    "nomNormalise": "huile_olive",
+    "categorie": "matiere_grasse",
+    "uniteParDefaut": "c_a_soupe",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac229"
+    },
+    "nom": "Beurre doux",
+    "nomNormalise": "beurre",
+    "categorie": "produit_laitier",
+    "uniteParDefaut": "g",
+    "allergenes": [
+      "lait"
+    ],
+    "regimesIncompatibles": [
+      "vegan"
+    ],
+    "substituts": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac22a"
+        },
+        "nom": "Margarine végétale",
+        "ratio": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac227"
+        },
+        "nom": "Huile de tournesol",
+        "ratio": {
+          "$numberDouble": "0.8"
+        },
+        "note": "En pâtisserie, réduire de 20 %"
+      }
+    ],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac22a"
+    },
+    "nom": "Margarine végétale",
+    "nomNormalise": "margarine_vegetale",
+    "categorie": "matiere_grasse",
+    "uniteParDefaut": "g",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac22b"
+    },
+    "nom": "Lait entier",
+    "nomNormalise": "lait",
+    "categorie": "produit_laitier",
+    "uniteParDefaut": "ml",
+    "allergenes": [
+      "lait"
+    ],
+    "regimesIncompatibles": [
+      "vegan"
+    ],
+    "substituts": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac22f"
+        },
+        "nom": "Lait de coco",
+        "ratio": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac22c"
+    },
+    "nom": "Lait caillé",
+    "nomNormalise": "lait_caille",
+    "categorie": "produit_laitier",
+    "uniteParDefaut": "g",
+    "allergenes": [
+      "lait"
+    ],
+    "regimesIncompatibles": [
+      "vegan"
+    ],
+    "substituts": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac22f"
+        },
+        "nom": "Lait de coco",
+        "ratio": {
+          "$numberInt": "1"
+        },
+        "note": "Ajouter un filet de citron pour l'acidité"
+      }
+    ],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac22d"
+    },
+    "nom": "Lait concentré sucré",
+    "nomNormalise": "lait_concentre",
+    "categorie": "produit_laitier",
+    "uniteParDefaut": "g",
+    "allergenes": [
+      "lait"
+    ],
+    "regimesIncompatibles": [
+      "vegan"
+    ],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac22e"
+    },
+    "nom": "Crème fraîche épaisse",
+    "nomNormalise": "creme_fraiche",
+    "categorie": "produit_laitier",
+    "uniteParDefaut": "cl",
+    "allergenes": [
+      "lait"
+    ],
+    "regimesIncompatibles": [
+      "vegan"
+    ],
+    "substituts": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac22f"
+        },
+        "nom": "Lait de coco",
+        "ratio": {
+          "$numberInt": "1"
+        },
+        "note": "Utiliser la partie épaisse du lait de coco"
+      }
+    ],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac22f"
+    },
+    "nom": "Lait de coco",
+    "nomNormalise": "lait_coco",
+    "categorie": "autre",
+    "uniteParDefaut": "ml",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac230"
+    },
+    "nom": "Œuf",
+    "nomNormalise": "oeuf",
+    "categorie": "oeuf",
+    "uniteParDefaut": "piece",
+    "allergenes": [
+      "oeufs"
+    ],
+    "regimesIncompatibles": [
+      "vegan"
+    ],
+    "substituts": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac231"
+        },
+        "nom": "Graines de lin moulues",
+        "ratio": {
+          "$numberInt": "1"
+        },
+        "note": "1 c. à soupe de lin moulu + 3 c. à soupe d'eau, 10 min de repos"
+      }
+    ],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac231"
+    },
+    "nom": "Graines de lin moulues",
+    "nomNormalise": "graines_lin",
+    "categorie": "autre",
+    "uniteParDefaut": "c_a_soupe",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac232"
+    },
+    "nom": "Oignon",
+    "nomNormalise": "oignon",
+    "categorie": "legume",
+    "uniteParDefaut": "piece",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac233"
+    },
+    "nom": "Ail",
+    "nomNormalise": "ail",
+    "categorie": "legume",
+    "uniteParDefaut": "gousse",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac234"
+    },
+    "nom": "Carotte",
+    "nomNormalise": "carotte",
+    "categorie": "legume",
+    "uniteParDefaut": "piece",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac235"
+    },
+    "nom": "Chou blanc",
+    "nomNormalise": "chou",
+    "categorie": "legume",
+    "uniteParDefaut": "piece",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac236"
+    },
+    "nom": "Manioc",
+    "nomNormalise": "manioc",
+    "categorie": "legume",
+    "uniteParDefaut": "piece",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac237"
+    },
+    "nom": "Aubergine",
+    "nomNormalise": "aubergine",
+    "categorie": "legume",
+    "uniteParDefaut": "piece",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac238"
+    },
+    "nom": "Patate douce",
+    "nomNormalise": "patate_douce",
+    "categorie": "legume",
+    "uniteParDefaut": "piece",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac239"
+    },
+    "nom": "Tomate",
+    "nomNormalise": "tomate",
+    "categorie": "legume",
+    "uniteParDefaut": "piece",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac23a"
+    },
+    "nom": "Concentré de tomate",
+    "nomNormalise": "concentre_tomate",
+    "categorie": "condiment",
+    "uniteParDefaut": "g",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac23b"
+    },
+    "nom": "Concombre",
+    "nomNormalise": "concombre",
+    "categorie": "legume",
+    "uniteParDefaut": "piece",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac23c"
+    },
+    "nom": "Citron vert",
+    "nomNormalise": "citron",
+    "categorie": "fruit",
+    "uniteParDefaut": "piece",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac23d"
+    },
+    "nom": "Piment antillais",
+    "nomNormalise": "piment",
+    "categorie": "epice",
+    "uniteParDefaut": "piece",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac23e"
+    },
+    "nom": "Poivre noir",
+    "nomNormalise": "poivre",
+    "categorie": "epice",
+    "uniteParDefaut": "pincee",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac23f"
+    },
+    "nom": "Noix de muscade",
+    "nomNormalise": "muscade",
+    "categorie": "epice",
+    "uniteParDefaut": "pincee",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac240"
+    },
+    "nom": "Sel fin",
+    "nomNormalise": "sel",
+    "categorie": "condiment",
+    "uniteParDefaut": "pincee",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac241"
+    },
+    "nom": "Nététou (néré fermenté)",
+    "nomNormalise": "netetou",
+    "categorie": "condiment",
+    "uniteParDefaut": "c_a_cafe",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac242"
+    },
+    "nom": "Moutarde de Dijon",
+    "nomNormalise": "moutarde",
+    "categorie": "condiment",
+    "uniteParDefaut": "c_a_soupe",
+    "allergenes": [
+      "moutarde"
+    ],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac243"
+    },
+    "nom": "Persil plat",
+    "nomNormalise": "persil",
+    "categorie": "herbe",
+    "uniteParDefaut": "botte",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac244"
+    },
+    "nom": "Menthe fraîche",
+    "nomNormalise": "menthe",
+    "categorie": "herbe",
+    "uniteParDefaut": "botte",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac245"
+    },
+    "nom": "Sucre en poudre",
+    "nomNormalise": "sucre",
+    "categorie": "sucre",
+    "uniteParDefaut": "g",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac246"
+    },
+    "nom": "Sucre vanillé",
+    "nomNormalise": "sucre_vanille",
+    "categorie": "sucre",
+    "uniteParDefaut": "sachet",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac247"
+    },
+    "nom": "Raisins secs",
+    "nomNormalise": "raisins_secs",
+    "categorie": "fruit_sec",
+    "uniteParDefaut": "g",
+    "allergenes": [
+      "sulfites"
+    ],
+    "regimesIncompatibles": [],
+    "substituts": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac248"
+        },
+        "nom": "Dattes dénoyautées",
+        "ratio": {
+          "$numberInt": "1"
+        },
+        "note": "Couper les dattes en petits morceaux"
+      }
+    ],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac248"
+    },
+    "nom": "Dattes dénoyautées",
+    "nomNormalise": "dattes",
+    "categorie": "fruit_sec",
+    "uniteParDefaut": "g",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac249"
+    },
+    "nom": "Graines de sésame",
+    "nomNormalise": "graines_sesame",
+    "categorie": "autre",
+    "uniteParDefaut": "c_a_soupe",
+    "allergenes": [
+      "sesame"
+    ],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac24a"
+    },
+    "nom": "Eau de fleur d'oranger",
+    "nomNormalise": "fleur_oranger",
+    "categorie": "autre",
+    "uniteParDefaut": "c_a_soupe",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac24b"
+    },
+    "nom": "Fleurs d'hibiscus séchées (bissap)",
+    "nomNormalise": "hibiscus",
+    "categorie": "autre",
+    "uniteParDefaut": "g",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac24c"
+    },
+    "nom": "Eau",
+    "nomNormalise": "eau",
+    "categorie": "boisson",
+    "uniteParDefaut": "l",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac24d"
+    },
+    "nom": "Levure chimique",
+    "nomNormalise": "levure_chimique",
+    "categorie": "autre",
+    "uniteParDefaut": "sachet",
+    "allergenes": [],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac24e"
+    },
+    "nom": "Vin blanc sec",
+    "nomNormalise": "vin_blanc",
+    "categorie": "boisson",
+    "uniteParDefaut": "cl",
+    "allergenes": [
+      "sulfites"
+    ],
+    "regimesIncompatibles": [
+      "halal",
+      "sans_alcool"
+    ],
+    "substituts": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac23c"
+        },
+        "nom": "Citron vert",
+        "ratio": {
+          "$numberDouble": "0.1"
+        },
+        "note": "Jus d'un citron dilué dans un peu d'eau"
+      }
+    ],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac24f"
+    },
+    "nom": "Chocolat noir 70 %",
+    "nomNormalise": "chocolat_noir",
+    "categorie": "sucre",
+    "uniteParDefaut": "g",
+    "allergenes": [
+      "soja"
+    ],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac250"
+    },
+    "nom": "Poudre d'amande",
+    "nomNormalise": "poudre_amande",
+    "categorie": "fruit_sec",
+    "uniteParDefaut": "g",
+    "allergenes": [
+      "fruits_a_coque"
+    ],
+    "regimesIncompatibles": [],
+    "substituts": [],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac251"
+    },
+    "nom": "Bouillon de légumes",
+    "nomNormalise": "bouillon_legumes",
+    "categorie": "condiment",
+    "uniteParDefaut": "ml",
+    "allergenes": [
+      "celeri"
+    ],
+    "regimesIncompatibles": [],
+    "substituts": [
+      {
+        "ingredientId": {
+          "$oid": "6b08b18c6f6dee98cfaac24c"
+        },
+        "nom": "Eau",
+        "ratio": {
+          "$numberInt": "1"
+        },
+        "note": "Saler davantage"
+      }
+    ],
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  }
+]

@@ -1,0 +1,1149 @@
+[
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac26e"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac252"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20f"
+      },
+      "pseudo": "awa_gourmande"
+    },
+    "texte": "Exactement le goût de chez ma grand-mère à Thiès ! J'ai remplacé l'huile d'arachide par du tournesol (allergie) et c'est parfait.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "2"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1768348800000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac26f"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac252"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "texte": "Merci Awa ! Le tournesol marche très bien, laisse juste bien caraméliser le concentré.",
+    "parentId": {
+      "$oid": "6b08b18c6f6dee98cfaac26e"
+    },
+    "ancetres": [
+      {
+        "$oid": "6b08b18c6f6dee98cfaac26e"
+      }
+    ],
+    "profondeur": {
+      "$numberInt": "1"
+    },
+    "nbReponses": {
+      "$numberInt": "1"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1768413600000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac270"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac252"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20f"
+      },
+      "pseudo": "awa_gourmande"
+    },
+    "texte": "Noté, je le laisserai plus longtemps la prochaine fois.",
+    "parentId": {
+      "$oid": "6b08b18c6f6dee98cfaac26f"
+    },
+    "ancetres": [
+      {
+        "$oid": "6b08b18c6f6dee98cfaac26e"
+      },
+      {
+        "$oid": "6b08b18c6f6dee98cfaac26f"
+      }
+    ],
+    "profondeur": {
+      "$numberInt": "2"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1768435200000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac271"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac252"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac210"
+      },
+      "pseudo": "fatou_veggie"
+    },
+    "texte": "Tu as mis du nététou aussi ? Ma mère n'en met jamais.",
+    "parentId": {
+      "$oid": "6b08b18c6f6dee98cfaac26e"
+    },
+    "ancetres": [
+      {
+        "$oid": "6b08b18c6f6dee98cfaac26e"
+      }
+    ],
+    "profondeur": {
+      "$numberInt": "1"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1768521600000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac272"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac252"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac211"
+      },
+      "pseudo": "jean_patissier"
+    },
+    "texte": "Premier plat sénégalais pour moi : réussi mais long ! Le riz a un peu collé.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "1"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1768867200000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "4"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac273"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac252"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "texte": "Rince le riz brisé trois fois et cuis-le à couvert, à feu doux.",
+    "parentId": {
+      "$oid": "6b08b18c6f6dee98cfaac272"
+    },
+    "ancetres": [
+      {
+        "$oid": "6b08b18c6f6dee98cfaac272"
+      }
+    ],
+    "profondeur": {
+      "$numberInt": "1"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1768942800000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac274"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac252"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac214"
+      },
+      "pseudo": "claire_bio"
+    },
+    "texte": "Une merveille, toute la famille a adoré. Le xooñ a disparu en deux minutes.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1770508800000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac275"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac252"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac213"
+      },
+      "pseudo": "aminata_sg"
+    },
+    "texte": "Sans gluten et sans lait, enfin un plat de fête que je peux manger sans me poser de question.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1772323200000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18c6f6dee98cfaac276"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac253"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac213"
+      },
+      "pseudo": "aminata_sg"
+    },
+    "texte": "La marinade d'une nuit change tout. Recette validée !",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "1"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1770249600000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac277"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac253"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "texte": "Merci ! Tu peux aussi griller le poulet au feu de bois.",
+    "parentId": {
+      "$oid": "6b08b18c6f6dee98cfaac276"
+    },
+    "ancetres": [
+      {
+        "$oid": "6b08b18c6f6dee98cfaac276"
+      }
+    ],
+    "profondeur": {
+      "$numberInt": "1"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1770321600000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac278"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac253"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac215"
+      },
+      "pseudo": "ibrahima_dev"
+    },
+    "texte": "Bon mais trop acide à mon goût, je mettrai 3 citrons la prochaine fois.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1773273600000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "4"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac279"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac253"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac211"
+      },
+      "pseudo": "jean_patissier"
+    },
+    "texte": "Les oignons confits sont incroyables.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1775088000000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac27a"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac254"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac211"
+      },
+      "pseudo": "jean_patissier"
+    },
+    "texte": "Onctueux, réconfortant. Je l'ai fait avec de l'agneau, très bon aussi.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1773532800000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac27b"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac254"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac215"
+      },
+      "pseudo": "ibrahima_dev"
+    },
+    "texte": "Le meilleur mafé testé ici.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1775779200000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac27c"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac254"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac214"
+      },
+      "pseudo": "claire_bio"
+    },
+    "texte": "Existe-t-il une version sans viande ?",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "1"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1781049600000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac27d"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac254"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "texte": "Oui, remplace le bœuf par de la patate douce et du gombo, cuisson réduite à 40 min.",
+    "parentId": {
+      "$oid": "6b08b18d6f6dee98cfaac27c"
+    },
+    "ancetres": [
+      {
+        "$oid": "6b08b18d6f6dee98cfaac27c"
+      }
+    ],
+    "profondeur": {
+      "$numberInt": "1"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1781136000000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac27e"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac255"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac215"
+      },
+      "pseudo": "ibrahima_dev"
+    },
+    "texte": "Ça me rappelle les matins à Ziguinchor.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1775347200000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac27f"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac256"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "texte": "Bien dosé en sucre, bravo Awa.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "1"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1774396800000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac280"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac256"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20f"
+      },
+      "pseudo": "awa_gourmande"
+    },
+    "texte": "Merci chef ! Les raisins secs sont facultatifs.",
+    "parentId": {
+      "$oid": "6b08b18d6f6dee98cfaac27f"
+    },
+    "ancetres": [
+      {
+        "$oid": "6b08b18d6f6dee98cfaac27f"
+      }
+    ],
+    "profondeur": {
+      "$numberInt": "1"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1774465200000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac281"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac256"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac210"
+      },
+      "pseudo": "fatou_veggie"
+    },
+    "texte": "Très bon, j'ai ajouté un peu de noix de coco râpée.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1775001600000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "4"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac282"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac257"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "texte": "Indispensable pour le ftour.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1771545600000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac283"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac257"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac212"
+      },
+      "pseudo": "koffi_healthy"
+    },
+    "texte": "Je réduis le sucre de moitié, toujours aussi bon.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1772409600000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac284"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac257"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac211"
+      },
+      "pseudo": "jean_patissier"
+    },
+    "texte": "Belle couleur, goût surprenant pour un Lyonnais !",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1774828800000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "4"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac285"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac258"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20e"
+      },
+      "pseudo": "moussa_cuisine"
+    },
+    "texte": "Pâte bien fine, il faut juste plus de piment.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "1"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1777593600000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "4"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac286"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac258"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac215"
+      },
+      "pseudo": "ibrahima_dev"
+    },
+    "texte": "C'est noté, j'ai mis la version douce pour les enfants.",
+    "parentId": {
+      "$oid": "6b08b18d6f6dee98cfaac285"
+    },
+    "ancetres": [
+      {
+        "$oid": "6b08b18d6f6dee98cfaac285"
+      }
+    ],
+    "profondeur": {
+      "$numberInt": "1"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1777672800000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac287"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac259"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac214"
+      },
+      "pseudo": "claire_bio"
+    },
+    "texte": "La vraie, sans gruyère. Parfaite avec une salade verte.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1770681600000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "4"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac288"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac259"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac215"
+      },
+      "pseudo": "ibrahima_dev"
+    },
+    "texte": "Un peu salée avec les lardons fumés.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1771372800000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "3"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac289"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac25a"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac210"
+      },
+      "pseudo": "fatou_veggie"
+    },
+    "texte": "Les plus fines que j'aie réussies.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "1"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1770076800000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac28a"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac25a"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac211"
+      },
+      "pseudo": "jean_patissier"
+    },
+    "texte": "Le secret : le repos d'une heure !",
+    "parentId": {
+      "$oid": "6b08b18d6f6dee98cfaac289"
+    },
+    "ancetres": [
+      {
+        "$oid": "6b08b18d6f6dee98cfaac289"
+      }
+    ],
+    "profondeur": {
+      "$numberInt": "1"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1770120000000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac28b"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac25a"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac20f"
+      },
+      "pseudo": "awa_gourmande"
+    },
+    "texte": "Parfaites pour le goûter des enfants.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1770595200000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac28c"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac25c"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac210"
+      },
+      "pseudo": "fatou_veggie"
+    },
+    "texte": "Frais et rassasiant, je l'emporte au bureau.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1778803200000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "5"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08b18d6f6dee98cfaac28d"
+    },
+    "recetteId": {
+      "$oid": "6b08b18c6f6dee98cfaac25d"
+    },
+    "auteur": {
+      "_id": {
+        "$oid": "6b08b18c6f6dee98cfaac211"
+      },
+      "pseudo": "jean_patissier"
+    },
+    "texte": "Rapide et délicieux, le vin blanc fait tout.",
+    "parentId": null,
+    "ancetres": [],
+    "profondeur": {
+      "$numberInt": "0"
+    },
+    "nbReponses": {
+      "$numberInt": "0"
+    },
+    "statut": "visible",
+    "dateCreation": {
+      "$date": {
+        "$numberLong": "1780617600000"
+      }
+    },
+    "schemaVersion": {
+      "$numberInt": "1"
+    },
+    "note": {
+      "$numberInt": "5"
+    }
+  }
+]
